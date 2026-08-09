@@ -1,0 +1,6 @@
+{
+  "name": "Marketplace BR - Shopee Like",
+  "description": "Plataforma de e-commerce e marketplace brasileira estilo Shopee com ofertas relâmpago, painel do vendedor, sistema de afiliados, carrinho de compras e checkout PIX instantâneo com QR Code.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
